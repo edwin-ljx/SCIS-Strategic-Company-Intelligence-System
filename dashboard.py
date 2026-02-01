@@ -41,7 +41,7 @@ DATA_PATH = 'processed_dashboard_data.csv'
 SEED = 42
 
 # API Key Configuration
-GEMINI_API_KEY = "AIzaSyDYjIXSxR-6h2nT86mIt1WwSTd7hwZOByg"
+GEMINI_API_KEY = "Get Your API from Google Gemini"
 
 
 # =============================================================================
