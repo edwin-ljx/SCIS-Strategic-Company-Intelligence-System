@@ -1,0 +1,26 @@
+# SCIS: Strategic Company Intelligence System
+# Python 3.13+ Requirements
+
+# Data Processing & ML
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+openpyxl>=3.1.0
+
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Dashboard & Visualization
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# Generative AI
+google-generativeai>=0.3.0
+
+# Geocoding & Geographic Data
+pgeocode>=0.4.0
+geopy>=2.3.0
+
+# Utilities
+requests>=2.31.0
